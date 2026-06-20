@@ -1,0 +1,17 @@
+{
+  "name": "prompt-hasher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "iffness2002",
+  "bin": {
+    "phash": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/hash.ts && node --experimental-strip-types --check src/normalize.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
